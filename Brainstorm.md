@@ -1,4 +1,3 @@
-# Todo
 We are creating a 2D dungeon crawler game this is a list of ideas that will be implemented in the game
 
 ## Main hub
