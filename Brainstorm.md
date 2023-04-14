@@ -12,7 +12,7 @@ From the main hub it should be possible to go to the dungeon.
 Dungeon should be procedurally generated.
 
 - 1 floor that randomly changes?
-- x floors? 
+- are we using multiple floors? 
 - will we be able to go to deeper in the dungeon?
 
 ## Design
